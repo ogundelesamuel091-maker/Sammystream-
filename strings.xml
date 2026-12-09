@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SammyStream</string>
+    <string name="tagline">Watch. Stream. Create. Connect.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_live">LIVE</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_subscriptions">Subscriptions</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_hint">Search movies, creators, live…</string>
+    <string name="go_live">Go Live</string>
+    <string name="creator_studio">Creator Studio</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+</resources>
